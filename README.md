@@ -97,6 +97,19 @@ Python·FastAPI와 Java·Spring으로 API를 구현하면서 입력 품질, 시�
 <tr>
 <td width="50%" valign="top">
 
+### 🩺 글로케어 (Glocare)
+
+> 베트남인 요양보호사 교육생의 가입·결제·학습을 한 곳에서 진행하는 교육·취업 플랫폼 리뉴얼.
+
+- 테스트 결제 환경에서 **토스페이먼츠 결제·환불 흐름**을 재현해 검증했습니다.
+- 승인 뒤 기록 실패, 환불된 회차 재결제 같은 예외 경로를 수정했습니다.
+- 교육생 웹의 **CBT 모의시험과 강의 진도 저장**을 DB와 연결해 구현했습니다.
+
+`TypeScript` `PostgreSQL` `Supabase` `Toss Payments`
+
+</td>
+<td width="50%" valign="top">
+
 ### 📡 WikiPulse
 
 > 위키백과의 관심 변화에서 이슈를 찾고, 관련 미국 상장 종목을 근거와 함께 연결하는 서비스.
@@ -111,6 +124,8 @@ Python·FastAPI와 Java·Spring으로 API를 구현하면서 입력 품질, 시�
 [`Repository →`](https://github.com/team-926/WikiPulse)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### ☂️ 빌리산 (Billisan)
@@ -126,8 +141,6 @@ Python·FastAPI와 Java·Spring으로 API를 구현하면서 입력 품질, 시�
 [`Repository →`](https://github.com/Billisan/Billisan)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🗺️ HaruRoute
@@ -143,6 +156,8 @@ Python·FastAPI와 Java·Spring으로 API를 구현하면서 입력 품질, 시�
 [`Repository →`](https://github.com/HaruRoute)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🌊 SpaceNet8 모델 경량화
@@ -155,8 +170,6 @@ Python·FastAPI와 Java·Spring으로 API를 구현하면서 입력 품질, 시�
 `Python` `Deep Learning` `Docker` `Linux`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🎲 Minecraft-Server-Manager
@@ -171,6 +184,8 @@ Python·FastAPI와 Java·Spring으로 API를 구현하면서 입력 품질, 시�
 [`Repository →`](https://github.com/ClOhmYee/Minecraft-Server-Manager)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 📆 Mini-Calendar-Portable
@@ -186,6 +201,7 @@ Python·FastAPI와 Java·Spring으로 API를 구현하면서 입력 품질, 시�
 [`Repository →`](https://github.com/ClOhmYee/Mini-Calendar-Portable)
 
 </td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
